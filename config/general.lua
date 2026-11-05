@@ -1,4 +1,6 @@
 return {
+   enable_kitty_keyboard = false,
+
    -- behaviours
    automatically_reload_config = true,
    exit_behavior = 'Close', -- if the shell program exited with a successful status

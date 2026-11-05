@@ -113,6 +113,8 @@ local keys = {
    },
 
    -- cursor movement --
+   { key = 'Enter',      mods = 'SHIFT',       action = act.SendString '\x1b[13;2u' },
+   { key = 'Enter',      mods = 'CTRL',        action = act.SendString '\x1b[13;5u' },
    { key = 'LeftArrow',  mods = mod.SUPER,     action = act.SendString '\x1bOH' },
    { key = 'RightArrow', mods = mod.SUPER,     action = act.SendString '\x1bOF' },
    { key = 'Backspace',  mods = mod.SUPER,     action = act.SendString '\x15' },
